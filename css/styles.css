@@ -1040,3 +1040,32 @@ button, .btn {
         justify-content: flex-end;
     }
 }
+
+/* Wachtwoord oogje */
+.password-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-wrapper .input-field {
+    padding-right: 2.75rem;
+    width: 100%;
+}
+
+.btn-toggle-password {
+    position: absolute;
+    right: 0.5rem;
+    background: none;
+    border: none;
+    color: #94a3b8;
+    cursor: pointer;
+    padding: 0.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-toggle-password:hover {
+    color: #f8fafc;
+}

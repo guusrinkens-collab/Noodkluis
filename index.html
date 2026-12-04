@@ -50,12 +50,23 @@
 
             <div class="form-group">
                 <label for="setup-passphrase">Kies Kluis PIN of Wachtwoord *</label>
-                <input type="password" id="setup-passphrase" class="input-field" placeholder="Minimaal 6 tekens" autocomplete="new-password">
+                <div class="password-wrapper">
+                    <input type="password" id="setup-passphrase" class="input-field" placeholder="Minimaal 6 tekens" autocomplete="new-password">
+                    <button type="button" class="btn-toggle-password" data-target="setup-passphrase" aria-label="Toon of verberg wachtwoord" title="Toon/verberg wachtwoord">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                    </button>
+                </div>
+                <button type="button" id="btn-generate-password" class="btn-sm btn-outline" style="margin-top: 0.4rem;">Genereer sterk wachtwoord</button>
             </div>
 
             <div class="form-group">
                 <label for="setup-passphrase-confirm">Bevestig PIN of Wachtwoord *</label>
-                <input type="password" id="setup-passphrase-confirm" class="input-field" placeholder="Herhaal gekozen PIN" autocomplete="new-password">
+                <div class="password-wrapper">
+                    <input type="password" id="setup-passphrase-confirm" class="input-field" placeholder="Herhaal gekozen PIN" autocomplete="new-password">
+                    <button type="button" class="btn-toggle-password" data-target="setup-passphrase-confirm" aria-label="Toon of verberg wachtwoord" title="Toon/verberg wachtwoord">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                    </button>
+                </div>
             </div>
 
             <button id="btn-setup-create" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">Maak Veilige Kluis Aan</button>
@@ -92,7 +103,12 @@
 
             <div class="form-group">
                 <label for="unlock-passphrase">Kluis PIN of Wachtwoord</label>
-                <input type="password" id="unlock-passphrase" class="input-field" placeholder="Voer je PIN in" autocomplete="current-password">
+                <div class="password-wrapper">
+                    <input type="password" id="unlock-passphrase" class="input-field" placeholder="Voer je PIN in" autocomplete="current-password">
+                    <button type="button" class="btn-toggle-password" data-target="unlock-passphrase" aria-label="Toon of verberg wachtwoord" title="Toon/verberg wachtwoord">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                    </button>
+                </div>
             </div>
 
             <button id="btn-unlock" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">Ontgrendel Kluis</button>

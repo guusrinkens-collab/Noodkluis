@@ -1684,3 +1684,33 @@ document.addEventListener('DOMContentLoaded', () => {
     window.app = new AppController();
     window.app.init();
 });
+
+// Wachtwoord zichtbaarheid (oogje) & sterk wachtwoord generator
+document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.btn-toggle-password').forEach((btn) => {
+        btn.addEventListener('click', () => {
+            const target = document.getElementById(btn.dataset.target);
+            if (!target) return;
+            target.type = target.type === 'password' ? 'text' : 'password';
+        });
+    });
+
+    const genBtn = document.getElementById('btn-generate-password');
+    if (genBtn) {
+        genBtn.addEventListener('click', () => {
+            const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789!@#$%&*?';
+            const arr = new Uint32Array(16);
+            crypto.getRandomValues(arr);
+            const pwd = Array.from(arr, (x) => chars[x % chars.length]).join('');
+
+            const p1 = document.getElementById('setup-passphrase');
+            const p2 = document.getElementById('setup-passphrase-confirm');
+            if (p1 && p2) {
+                p1.value = pwd;
+                p2.value = pwd;
+                p1.type = 'text';
+                p2.type = 'text';
+            }
+        });
+    }
+});
