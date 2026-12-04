@@ -5,7 +5,7 @@
  * Pre-cachet de volledige applicatie shell (HTML, CSS, JS modules, iconen).
  */
 
-const CACHE_NAME = 'noodkluis-shell-v2';
+const CACHE_NAME = 'noodkluis-shell-v3';
 
 const APP_SHELL_ASSETS = [
     './',
